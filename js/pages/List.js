@@ -250,9 +250,9 @@ export default {
 
                         <button
                             class="btn-no-cover"
-                            @click="jumpTo(75)"
+                            @click="jumpTo(84)"
                         >
-                            The Hell Origin has been placed at #76, above Blade of Justice and below hot rod. This change pushes Redemption into the Legacy List.
+                            Anahita has been placed at #85, above Biohazard and below Carcano. This change pushes iridium into the Legacy List.
                         </button>
                     </div>
 
