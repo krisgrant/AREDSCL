@@ -4,5 +4,10 @@
    "verifier": "KrisYa",
     "verification": "https://youtu.be/XlTT7Nkp3HU?si=ewYAF2tObzMzSo7b",
     "percentToQualify": 100,
-    "records": []
+    "records": [{
+            "user": "SMango23",
+            "link": "https://www.youtube.com/watch?v=yaddm1hfN2E",
+            "percent": 100,
+            "hz": "360"
+        }]
 }
