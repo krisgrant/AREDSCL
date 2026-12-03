@@ -229,9 +229,9 @@ export default {
 
                         <button
                             class="btn-no-cover"
-                            @click="jumpTo(49)"
+                            @click="jumpTo(36)"
                         >
-                            AMoricah has been placed at #50, above Stay With Me and below Taj is Good. This pushes Stay With Me into the Legacy List. 
+                            The Shit of 87 has been re-placed at #37, above I HATE ROBLOX and below Clocknation. This pushes AMoricah into the Legacy List.
                         </button>
                     </div>
 
