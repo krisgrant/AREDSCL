@@ -222,16 +222,16 @@ export default {
                         <br>
 
                         <p class="extended">
-                            October 31st 2026
+                            December 3rd 2026
                         </p>
 
                         <br><br>
 
                         <button
                             class="btn-no-cover"
-                            @click="jumpTo(4)"
+                            @click="jumpTo(49)"
                         >
-                            BLACK DOMINATOR has been placed at #5, above The Sapphire and below krisbadtime. This pushes EDGE OF REALITY out of the Top 10, Fishe into the Extended List and Untitled challenge into the Legacy List. 
+                            AMoricah has been placed at #50, above Stay With Me and below Taj is Good. This pushes Stay With Me into the Legacy List. 
                         </button>
                     </div>
 
