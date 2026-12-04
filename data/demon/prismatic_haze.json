@@ -40,5 +40,12 @@
             "link": "https://www.youtube.com/watch?v=s9XsdJUX9R4",
             "percent": 100,
             "hz": "240"
-        }]
+        },
+        {
+            "user": "Simplerr",
+            "link": "https://youtu.be/DGaBewM7Ot0?si=_9pGcuGuBTFo0i02",
+            "percent": 100,
+            "hz": "60"
+        }
+    ]
 }

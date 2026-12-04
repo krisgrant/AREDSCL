@@ -22,5 +22,12 @@
             "link": "https://www.youtube.com/watch?v=OfuITUvmkqY",
             "percent": 100,
             "hz": "240"
-        }]
+        },
+        {
+            "user": "diewise",
+            "link": "https://www.youtube.com/watch?v=qSqUDLPHetk",
+            "percent": 100,
+            "hz": "480"
+        }
+    ]
 }

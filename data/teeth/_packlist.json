@@ -368,6 +368,7 @@
                                        {   
         "name": "The MrSimplerr Collection",
         "levels": [
+            "rust",
             "atomic_cannon",
             "cybernetic_crescent",
             "chromatic_haze",
