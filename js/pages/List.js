@@ -243,16 +243,16 @@ export default {
                         <br>
 
                         <p class="extended">
-                            November 12th 2026
+                            December 5th 2026
                         </p>
 
                         <br><br>
 
                         <button
                             class="btn-no-cover"
-                            @click="jumpTo(84)"
+                            @click="jumpTo(40)"
                         >
-                            Anahita has been placed at #85, above Biohazard and below Carcano. This change pushes iridium into the Legacy List.
+                            Friday Vortex has been placed at #41, above Generic Wave and below super probably level. This change pushes hot rod into the Extended List and Twilight Spire into the Legacy List.
                         </button>
                     </div>
 
