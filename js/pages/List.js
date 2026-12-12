@@ -222,16 +222,16 @@ export default {
                         <br>
 
                         <p class="extended">
-                            December 3rd 2026
+                            December 12th 2026
                         </p>
 
                         <br><br>
 
                         <button
                             class="btn-no-cover"
-                            @click="jumpTo(36)"
+                            @click="jumpTo(23)"
                         >
-                            The Shit of 87 has been re-placed at #37, above I HATE ROBLOX and below Clocknation. This pushes AMoricah into the Legacy List.
+                            uwuweta has been removed from the list due to it no longer being available on the servers (Formerly at #24). This pushes Fishe back into the Main List and AMoricah back into the Extended List.
                         </button>
                     </div>
 
